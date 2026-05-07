@@ -12,7 +12,7 @@
   "author": "Ahmed Haque",
   "license": "ISC",
   "dependencies": {
-    "axios": "^0.12.0",
+    "axios": "^0.31.1",
     "body-parser": "^1.17.2",
     "express": "^4.15.4",
     "geocoder": "^0.2.2",
